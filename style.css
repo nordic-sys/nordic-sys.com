@@ -95,7 +95,18 @@ img { max-width: 100%; }
 .label { font-size: 15px; font-weight: 600; color: var(--muted); }
 .email { font-size: clamp(28px, 3.4vw, 48px); font-weight: 800; letter-spacing: -.03em; text-decoration: none; overflow-wrap: anywhere; }
 .pills { display: flex; flex-wrap: wrap; gap: 8px; }
-.pills a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid var(--ink); text-decoration: none; font-weight: 600; }
+.pills a { --b: var(--ink); display: inline-flex; align-items: center; gap: 9px; min-height: 46px; padding: 0 18px 0 14px; border-radius: 999px; border: 1.5px solid var(--line); background: #FFFFFF; text-decoration: none; font-weight: 600; transition: background .15s, color .15s, border-color .15s; }
+.pills svg { width: 20px; height: 20px; fill: var(--b); flex: none; transition: fill .15s; }
+.pills a:hover { opacity: 1; background: var(--b); border-color: var(--b); color: #FFFFFF; }
+.pills a:hover svg { fill: #FFFFFF; }
+.pills .instagram { --b: #E1306C; }
+.pills .instagram svg { fill: url(#ig); }
+.pills .instagram:hover { background: linear-gradient(45deg, #FA7E1E, #D62976 55%, #4F5BD5); border-color: transparent; }
+.pills .tiktok    { --b: #000000; }
+.pills .youtube   { --b: #FF0000; }
+.pills .x         { --b: #000000; }
+.pills .threads   { --b: #000000; }
+.pills .facebook  { --b: #0866FF; }
 .legal { flex: 1 1 100%; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
 .legal nav { display: flex; flex-wrap: wrap; gap: 20px; }
 
