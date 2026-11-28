@@ -25,21 +25,7 @@
   --max: 1360px;
   --pad: clamp(20px, 4vw, 48px);
   --radius: 28px;
-  color-scheme: light dark;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0C1424;
-    --ink: #F1EEE7;
-    --soft: #C3CAD7;
-    --muted: #9AA5B8;
-    --line: #26324A;
-    --band: #1A2A4C;
-    --band-ink: #F1EEE7;
-    --band-soft: #C3CDE0;
-    --tile: #131D33;
-  }
-  .mark { filter: invert(1) hue-rotate(180deg) brightness(1.15); }
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; }
