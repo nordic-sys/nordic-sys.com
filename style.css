@@ -66,6 +66,10 @@ img { max-width: 100%; }
 .field.sushi { --c: #EE9A7E; --fg: #2A1712; }
 .field.cedar { --c: #2F4A3A; --fg: #EDE6D6; }
 .field.ferd  { --c: #EFE6D2; --fg: #173F4A; }
+.field.vesper { --c: #2E2838; --fg: #EFE4D0; }
+.field.rack  { --c: #F2B21B; --fg: #1A1C22; }
+.field.babel { --c: #8F2A19; --fg: #EEE6D3; }
+.field.wide  { grid-column: 1 / -1; min-height: 0; }
 .field-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
 .icon { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 12px 30px rgba(0,0,0,.15); display: block; }
 .icon.glyph { display: flex; align-items: center; justify-content: center; background: var(--fg); box-shadow: none; }
