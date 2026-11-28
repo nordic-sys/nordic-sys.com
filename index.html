@@ -3,14 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nordic Sys — Indie games &amp; apps</title>
-<meta name="description" content="Nordic Sys is a small independent studio making cozy games and private-by-default apps. Now out: Helsa for iPhone.">
+<title>Nordic Sys — Cozy games &amp; honest apps</title>
+<meta name="description" content="Nordic Sys is a small studio from Hungary making cozy games and honest, private-by-default apps. Now out: Helsa for iPhone.">
 <link rel="canonical" href="https://nordic-sys.com/">
 <link rel="icon" href="img/logo.png" type="image/png">
 <link rel="apple-touch-icon" href="img/og-avatar.png">
+<link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#F6F4EF">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Nordic Sys — Indie games & apps, made with care">
-<meta property="og:description" content="Cozy worlds and private tools. Now out: Helsa for iPhone.">
+<meta property="og:title" content="Nordic Sys — Cozy games & honest apps">
+<meta property="og:description" content="A small studio from Hungary. No ads, no trackers, no streaks to lose. Now out: Helsa for iPhone.">
 <meta property="og:url" content="https://nordic-sys.com/">
 <meta property="og:image" content="https://nordic-sys.com/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -22,88 +24,101 @@
   <header class="top">
     <a class="brand" href="./"><img class="mark" src="img/logo.png" alt="" width="44" height="28">Nordic Sys</a>
     <nav>
-      <a href="#projects">Projects</a>
-      <a href="#follow">Follow</a>
-      <a href="press.html">Press</a>
+      <a href="#games">Games</a>
+      <a href="#apps">Apps</a>
+      <a class="cta" href="#contact">Say hello</a>
     </nav>
   </header>
 
   <section class="hero">
-    <h1>Indie games &amp; apps, made with care.</h1>
-    <p>Nordic Sys is a small independent studio. We make cozy worlds to spend an evening in, and quiet tools that keep your data where it belongs: with you.</p>
+    <h1>We make<br>cozy games<br>&amp; honest apps.</h1>
+    <p>A small studio from Hungary. Our games take their time. Our apps keep your data on your phone, where it belongs.</p>
   </section>
 
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="grid">
-      <article class="card">
-        <img src="img/helsa.png" alt="Helsa app icon" width="72" height="72">
+  <main class="fields">
+    <article id="apps" class="field helsa">
+      <div class="field-top">
+        <img class="icon" src="img/helsa.png" alt="Helsa app icon" width="112" height="112">
         <span class="status live">Out now</span>
-        <h3>Helsa</h3>
+      </div>
+      <div class="field-body">
         <span class="kind">App · iPhone, iPad, Apple Watch</span>
+        <h2>Helsa</h2>
         <p>Your Apple Health data, read and explained on your iPhone. No account, no scores, no Helsa server.</p>
         <div class="links">
-          <a href="https://apps.apple.com/app/helsa/id6804958717">App Store</a>
-          <a href="https://helsa.nordic-sys.com">Website</a>
+          <a class="btn solid" href="https://apps.apple.com/app/helsa/id6804958717">Get it on the App Store</a>
+          <a class="btn" href="https://helsa.nordic-sys.com">Website</a>
         </div>
-      </article>
+      </div>
+    </article>
 
-      <article class="card">
-        <img src="img/sushi-bear.png" alt="Sushi Bear game icon" width="72" height="72">
+    <article id="games" class="field sushi">
+      <div class="field-top">
+        <img class="icon" src="img/sushi-bear.png" alt="Sushi Bear game icon" width="112" height="112">
         <span class="status">In development</span>
-        <h3>Sushi Bear</h3>
+      </div>
+      <div class="field-body">
         <span class="kind">Game</span>
+        <h2>Sushi Bear</h2>
         <p>A cozy diorama sushi restaurant. Gather ingredients through the seasons, cook, and make friends.</p>
-      </article>
+      </div>
+    </article>
 
-      <article class="card">
-        <div class="glyph" aria-hidden="true">C</div>
+    <article class="field cedar">
+      <div class="field-top">
+        <div class="icon glyph" aria-hidden="true">
+          <svg width="52" height="62" viewBox="0 0 44 52" fill="none" stroke="#2F4A3A" stroke-width="2.5" stroke-linejoin="round"><path d="M22 3 L34 20 H27 L38 34 H28 L40 47 H4 L16 34 H6 L17 20 H10 Z"/><path d="M22 47 V51"/></svg>
+        </div>
         <span class="status">In development</span>
-        <h3>Cedar</h3>
+      </div>
+      <div class="field-body">
         <span class="kind">Game</span>
+        <h2>Cedar</h2>
         <p>A cosy homestead and survival game: a cabin in the woods, a slow season, and the work of making it a home.</p>
-      </article>
+      </div>
+    </article>
 
-      <article class="card">
-        <img src="img/ferd.png" alt="Ferð app icon" width="72" height="72">
+    <article class="field ferd">
+      <div class="field-top">
+        <img class="icon" src="img/ferd.png" alt="Ferð app icon" width="112" height="112">
         <span class="status">In development</span>
-        <h3>Ferð</h3>
+      </div>
+      <div class="field-body">
         <span class="kind">App · iPhone, iPad, Mac, Android</span>
+        <h2>Ferð</h2>
         <p>Mark where you have been, and see how much of the world is left. Your travels stay on your device.</p>
         <div class="links">
-          <a href="https://ferd.nordic-sys.com">Website</a>
+          <a class="btn" href="https://ferd.nordic-sys.com">Website</a>
         </div>
-      </article>
-    </div>
+      </div>
+    </article>
+  </main>
+
+  <section class="band">
+    <p class="big">No ads. No trackers.<br>No streaks to lose.</p>
+    <p class="small">Everything we make should be good company, not another thing to keep up with. That goes for this website too: no cookies, no analytics.</p>
   </section>
 
-  <section>
-    <h2>How we work</h2>
-    <div class="values">
-      <div><h3>Small on purpose</h3><p>A tiny team, a few projects at a time, each finished with care rather than rushed out.</p></div>
-      <div><h3>Private by default</h3><p>Our apps don't collect your data. No ads, no trackers, no third-party SDKs. This site has no cookies or analytics either.</p></div>
-      <div><h3>Nothing to feel bad about</h3><p>No streaks to break and no guilt mechanics. Our games and apps should be good company, not another obligation.</p></div>
+  <footer id="contact" class="foot">
+    <div class="col mail">
+      <span class="label">Say hello</span>
+      <a class="email" href="mailto:social@nordic-sys.com">social@nordic-sys.com</a>
     </div>
-  </section>
-
-  <section id="follow">
-    <h2>Follow along</h2>
-    <div class="follow">
-      <a href="https://www.instagram.com/nordicsysstudio/">Instagram</a>
-      <a href="https://www.tiktok.com/@nordic.sys">TikTok</a>
-      <a href="https://www.youtube.com/@nordicsysstudio">YouTube</a>
-      <a href="https://x.com/nordicsysstudio">X</a>
-      <a href="https://www.threads.com/@nordicsysstudio">Threads</a>
-      <a href="https://www.facebook.com/nordicsysstudio">Facebook</a>
+    <div class="col social">
+      <span class="label">Follow along</span>
+      <div class="pills">
+        <a href="https://www.instagram.com/nordicsysstudio/">Instagram</a>
+        <a href="https://www.tiktok.com/@nordic.sys">TikTok</a>
+        <a href="https://www.youtube.com/@nordicsysstudio">YouTube</a>
+        <a href="https://x.com/nordicsysstudio">X</a>
+        <a href="https://www.threads.com/@nordicsysstudio">Threads</a>
+        <a href="https://www.facebook.com/nordicsysstudio">Facebook</a>
+      </div>
     </div>
-  </section>
-
-  <footer>
-    <span>© 2026 Nordic Sys · <a href="mailto:social@nordic-sys.com">social@nordic-sys.com</a></span>
-    <nav>
-      <a href="press.html">Press kit</a>
-      <a href="privacy.html">Privacy · Impresszum</a>
-    </nav>
+    <div class="legal">
+      <span>© 2026 Nordic Sys — Jászay Norbert e.v., Hungary</span>
+      <nav><a href="press.html">Press kit</a><a href="privacy.html">Privacy · Impresszum</a></nav>
+    </div>
   </footer>
 </div>
 </body>
